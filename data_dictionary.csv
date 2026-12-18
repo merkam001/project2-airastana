@@ -1,0 +1,21 @@
+column,meaning,type,unit,allowed_range,missing_value_code
+review_id,anonymous review ID (SHA-256 of the store ID),text,-,16 hex characters,never missing
+source,store the review came from,categorical,-,"google_play, app_store",never missing
+app,airline app,categorical,-,"Air Astana, FlyArystan",never missing
+review_date,date of the review (Almaty time),date,YYYY-MM-DD,2013-01-26 to 2026-12-17,never missing
+review_hour,hour of the review (Almaty time),numeric (int),hour,0-23,never missing
+year,year of the review,numeric (int),year,2013-2026,never missing
+month,month of the review,numeric (int),month,1-12,never missing
+quarter,quarter of the review,numeric (int),quarter,1-4,never missing
+season,"peak = Jun-Sep, off_peak = Oct-May",categorical,-,"peak, off_peak",never missing
+weekday,day of the week,categorical,-,Monday-Sunday,never missing
+review_language,language of the text (by alphabet),categorical,-,"ru, kk, en, other, no_text",no_text = empty review
+rating,star rating,numeric (int),stars,1-5,never missing
+thumbs_up,'helpful' votes from other users,numeric (int),votes,0 and up,0 if the store gives none
+text_len,length of the review text,numeric (int),characters,0 and up,0 = empty review
+app_version,app version the review was written on,categorical,-,store version string,unknown
+has_reply,the airline replied to the review,binary,0/1,"0, 1",0 (App Store has no replies)
+reply_hours,hours from review to airline reply,numeric (float),hours,0 and up,empty = no reply or review edited after the reply
+topic,main topic by keywords (first match in order),categorical,-,"disruption, refund, baggage, app_tech, price, service, other",never missing
+disruption_flag,TARGET for H1 and H3: mentions cancellation / delay / reschedule,binary,0/1,"0, 1",never missing
+q3_group,test group for H1,categorical,-,"Q3_2025, Q3_2026, other",never missing

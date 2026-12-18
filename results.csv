@@ -1,0 +1,4 @@
+hypothesis,H0,result,p,decision
+H1,The share of reviews about cancellations/delays is the same in Jul-Sep 2025 and in Jul-Sep 2026.,"Jul-Sep 2025: 2.0% of 51 reviews vs Jul-Sep 2026: 2.3% of 43 (-0.4 pp), Fisher's exact, p = 1.0000 -> H0 not rejected",1.0,H0 not rejected
+H2,The average star rating is the same in the peak season (Jun-Sep) and in the off-peak season (Oct-May).,"Peak (Jun-Sep): 2.36 stars (n=671) vs Off-peak (Oct-May): 2.59 stars (n=1382) (-0.23), Welch t = -2.80, p = 0.0052 -> H0 rejected",0.005248534890534308,H0 rejected
+H3,The share of reviews about cancellations/delays is the same for FlyArystan and Air Astana.,"FlyArystan: 3.7% of 1221 reviews vs Air Astana: 1.7% of 832 (+2.0 pp), chi-square, p = 0.0113 -> H0 rejected",0.011337896220803244,H0 rejected

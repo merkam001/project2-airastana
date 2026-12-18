@@ -1,0 +1,9 @@
+step,rows_before,rows_after,removed,why
+load raw,2053,2053,0,file as downloaded (names and user photos were never saved)
+drop duplicate reviews,2053,2053,0,the same review came back under ru/en/kk queries or several App Store countries
+drop rows without a valid date,2053,2053,0,a date is needed for every test
+drop ratings outside 1-5,2053,2053,0,impossible value
+date filter from 2023-01-01 NOT applied,2053,2053,0,"it would leave only 874 rows (< 1000 required by the brief), so all years are kept, as set in advance"
+reply_hours < 0 set to missing,2053,2053,0,"16 reviews were edited after the reply, so the real waiting time is unknown"
+outlier check: thumbs_up,2053,2053,0,"229 reviews above Q3+3*IQR kept: real popular reviews, not errors"
+outlier check: reply_hours,2053,2053,0,101 replies after 90+ days kept: slow replies are real
